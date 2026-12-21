@@ -1,359 +1,405 @@
 {
- "generated_at": "2026-12-18 14:34 UTC",
+ "generated_at": "2026-12-21 14:33 UTC",
  "charts": {
   "sp500": {
    "status": "ok",
-   "last_obs": "2026-12-17",
-   "fetched_at": "2026-12-18 14:24 UTC"
+   "last_obs": "2026-12-18",
+   "fetched_at": "2026-12-21 14:25 UTC"
   },
   "nasdaq": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM",
    "last_obs": "2026-12-17",
    "fetched_at": "2026-12-18 14:24 UTC"
   },
   "dgs10": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
    "last_obs": "2026-12-16",
    "fetched_at": "2026-12-18 14:24 UTC"
   },
   "t10y2y": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y",
    "last_obs": "2026-12-17",
    "fetched_at": "2026-12-18 14:25 UTC"
   },
   "hy_oas": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
    "last_obs": "2026-12-16",
    "fetched_at": "2026-12-18 14:25 UTC"
   },
   "baa_spread": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
    "last_obs": "2026-12-16",
    "fetched_at": "2026-12-18 14:25 UTC"
   },
   "vix": {
    "status": "ok",
-   "last_obs": "2026-12-16",
-   "fetched_at": "2026-12-18 14:25 UTC"
+   "last_obs": "2026-12-17",
+   "fetched_at": "2026-12-21 14:26 UTC"
   },
   "dollar": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
    "last_obs": "2026-12-11",
    "fetched_at": "2026-12-18 14:25 UTC"
   },
   "gold": {
    "status": "ok",
-   "last_obs": "2026-12-18",
-   "fetched_at": "2026-12-18 14:25 UTC"
+   "last_obs": "2026-12-21",
+   "fetched_at": "2026-12-21 14:26 UTC"
   },
   "btc": {
    "status": "ok",
-   "last_obs": "2026-12-17",
-   "fetched_at": "2026-12-18 14:25 UTC"
+   "last_obs": "2026-12-20",
+   "fetched_at": "2026-12-21 14:26 UTC"
   },
   "fedfunds": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:26 UTC"
   },
   "walcl": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
    "last_obs": "2026-12-16",
    "fetched_at": "2026-12-18 14:26 UTC"
   },
   "m2_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:26 UTC"
   },
   "cpi_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:26 UTC"
   },
   "unrate": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:26 UTC"
   },
   "payems_chg": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "lfpr_prime": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNS11300060",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "jtsjol": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "icsa": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
    "last_obs": "2026-12-12",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "gdp_growth": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "wage_vs_cpi": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:27 UTC"
   },
   "umcsent": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "retail_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRSFS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "indpro_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "t5yie": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE",
    "last_obs": "2026-12-17",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "debt": {
    "status": "ok",
-   "last_obs": "2026-12-16",
-   "fetched_at": "2026-12-18 14:28 UTC"
+   "last_obs": "2026-12-17",
+   "fetched_at": "2026-12-21 14:28 UTC"
   },
   "debt_gdp": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEGDQ188S",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "deficit12": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MTSDS133FMS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:28 UTC"
   },
   "interest": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:29 UTC"
   },
   "cs_level": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA",
    "last_obs": "2026-09-01",
    "fetched_at": "2026-12-18 14:29 UTC"
   },
   "cs_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA",
    "last_obs": "2026-09-01",
    "fetched_at": "2026-12-18 14:29 UTC"
   },
   "mspus": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MSPUS",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:29 UTC"
   },
   "mortgage30": {
    "status": "ok",
    "last_obs": "2026-12-17",
-   "fetched_at": "2026-12-18 14:29 UTC"
+   "fetched_at": "2026-12-21 14:29 UTC"
   },
   "houst": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:29 UTC"
   },
   "permit": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PERMIT",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "msacsr": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MSACSR",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "zhvi": {
    "status": "ok",
    "last_obs": "2026-11-30",
-   "fetched_at": "2026-12-18 14:30 UTC"
+   "fetched_at": "2026-12-21 14:30 UTC"
   },
   "zori": {
    "status": "ok",
    "last_obs": "2026-11-30",
-   "fetched_at": "2026-12-18 14:30 UTC"
+   "fetched_at": "2026-12-21 14:30 UTC"
   },
   "delinq": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSFRMACBS",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "inventory": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ACTLISCOUUS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "wti": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
    "last_obs": "2026-12-15",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "gas": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW",
    "last_obs": "2026-12-14",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "natgas": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP",
    "last_obs": "2026-12-15",
    "fetched_at": "2026-12-18 14:30 UTC"
   },
   "elec": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU000072610",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:31 UTC"
   },
   "crude_prod": {
    "status": "ok",
    "last_obs": "2026-12-11",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "swb_fy": {
    "status": "manual",
    "last_obs": "2026-09-30",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "murder_rate": {
    "status": "manual",
    "last_obs": "2025-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "rtci_ytd": {
    "status": "ok",
    "last_obs": "2026-04-01",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "overdoses": {
    "status": "ok",
    "last_obs": "2026-07-01",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "fertility": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "life_exp": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "marriage": {
    "status": "manual",
    "last_obs": "2023-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "trust_media": {
    "status": "manual",
    "last_obs": "2025-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "church": {
    "status": "manual",
    "last_obs": "2020-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "ai_compute": {
    "status": "ok",
    "last_obs": "2026-12-17",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "ai_releases": {
    "status": "ok",
    "last_obs": "2026-07-01",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "sox": {
    "status": "ok",
-   "last_obs": "2026-12-18",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "last_obs": "2026-12-21",
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "datacenter": {
    "status": "ok",
    "last_obs": "2026-08-12-31",
-   "fetched_at": "2026-12-18 14:31 UTC"
+   "fetched_at": "2026-12-21 14:31 UTC"
   },
   "usdcny": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS",
    "last_obs": "2026-12-11",
    "fetched_at": "2026-12-18 14:31 UTC"
   },
   "china_trade": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IMPCH",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:31 UTC"
   },
   "sahm": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:31 UTC"
   },
   "ccsa": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CCSA",
    "last_obs": "2026-12-05",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "quits": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSQUR",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "temphelp": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TEMPHELPS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "ppi_yoy": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIFIS",
    "last_obs": "2026-11-01",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "cons_delinq": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCCLACBS",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "sloos": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:32 UTC"
   },
   "nfci": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI",
    "last_obs": "2026-12-11",
    "fetched_at": "2026-12-18 14:33 UTC"
   },
   "gpr": {
    "status": "ok",
    "last_obs": "2026-11-01",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:32 UTC"
   },
   "gscpi": {
    "status": "ok",
    "last_obs": "2026-11-30",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:32 UTC"
   },
   "approval": {
    "status": "failed",
-   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://api.votehub.com/polls?poll_type=approval&page_size=2000",
+   "error": "HTTPError: 410 Client Error: Gone for url: https://api.votehub.com/polls?poll_type=approval&page_size=2000",
    "last_obs": "2026-11-30",
    "fetched_at": "2026-12-17 14:33 UTC"
   },
@@ -364,84 +410,88 @@
    "fetched_at": "2026-12-10 14:30 UTC"
   },
   "consumer_debt": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTALSL",
    "last_obs": "2026-10-01",
    "fetched_at": "2026-12-18 14:33 UTC"
   },
   "debt_burden": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TDSP",
    "last_obs": "2026-07-01",
    "fetched_at": "2026-12-18 14:33 UTC"
   },
   "violent_crime": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "property_crime": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "homicide_clearance": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "incarceration": {
    "status": "manual",
    "last_obs": "2023-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "race_ethnicity": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "foreign_born": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:33 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "pop_growth": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SPPOPGROWUSA",
    "last_obs": "2025-01-01",
    "fetched_at": "2026-12-18 14:34 UTC"
   },
   "natural_increase": {
    "status": "manual",
    "last_obs": "2024-12-31",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "age_65plus": {
-   "status": "ok",
+   "status": "failed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=SPPOP65UPTOZSUSA",
    "last_obs": "2025-01-01",
    "fetched_at": "2026-12-18 14:34 UTC"
   },
   "naep_reading": {
    "status": "manual",
    "last_obs": "2023-12-31",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "naep_math": {
    "status": "manual",
    "last_obs": "2023-12-31",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "chronic_absenteeism": {
    "status": "manual",
    "last_obs": "2024-06-30",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "pisa_math": {
    "status": "manual",
    "last_obs": "2022-12-31",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   },
   "border_monthly": {
    "status": "ok",
    "last_obs": "2026-11-01",
-   "fetched_at": "2026-12-18 14:34 UTC"
+   "fetched_at": "2026-12-21 14:33 UTC"
   }
  }
 }
